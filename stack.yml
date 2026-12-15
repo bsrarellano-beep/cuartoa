@@ -10,11 +10,11 @@ services:
       labels:
         - "traefik.enable=true"
         - "traefik.http.routers.bsrarellano.entrypoints=http"
-        - "traefik.http.routers.bsrarellano.rule=Host(`bsrarellano.byronrm.com`)"
+        - "traefik.http.routers.bsrarellano.rule=Host(`bsrarellano.TU_IP.nip.io`)"
         - "traefik.http.middlewares.bsrarellano-https-redirect.redirectscheme.scheme=https"
         - "traefik.http.routers.bsrarellano.middlewares=bsrarellano-https-redirect"
         - "traefik.http.routers.bsrarellano-secure.entrypoints=https"
-        - "traefik.http.routers.bsrarellano-secure.rule=Host(`bsrarellano.byronrm.com`)"
+        - "traefik.http.routers.bsrarellano-secure.rule=Host(`bsrarellano.TU_IP.nip.io`)"
         - "traefik.http.routers.bsrarellano-secure.tls=true"
         - "traefik.http.routers.bsrarellano-secure.tls.certresolver=http"
         - "traefik.http.routers.bsrarellano-secure.service=bsrarellano"
